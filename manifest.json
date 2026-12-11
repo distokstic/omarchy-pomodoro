@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.distokstic.pomodoro",
+  "name": "Pomodoro",
+  "version": "1.0.0",
+  "author": "distokstic",
+  "description": "Floating semi-transparent Pomodoro timer",
+  "kinds": ["panel"],
+  "keepLoaded": true,
+  "entryPoints": { "panel": "Pomodoro.qml" }
+}
